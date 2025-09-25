@@ -1,0 +1,304 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+.container, .container-fluid {
+  width: 90%;
+  max-width: 1140px;
+  margin: auto;
+}
+
+.navbar {
+  background-color: #212529;
+  padding: 1rem;
+  color: white;
+}
+
+.navbar-brand {
+  color: #ffc107;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-toggler {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.navbar-nav {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .navbar-toggler {
+    display: block;
+  }
+  .navbar-collapse {
+    display: none;
+    flex-direction: column;
+    margin-top: 1rem;
+  }
+  .navbar-collapse.show {
+    display: flex;
+  }
+}
+
+.hero-section {
+  text-align: center;
+  margin: 3rem 0;
+}
+
+.hero-section h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.hero-section p {
+  color: #6c757d;
+}
+
+.cards {
+  display: flex;
+  gap: 1rem;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.card {
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  flex: 1;
+}
+
+.p-4 {
+  padding: 2rem;
+}
+
+.stat {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.text-primary {
+  color: #0d6efd;
+}
+
+.text-success {
+  color: #198754;
+}
+
+.date {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.row {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.col {
+  flex: 1;
+}
+
+.left {
+  flex: 1;
+  min-width: 280px;
+}
+
+.right {
+  flex: 2;
+  min-width: 300px;
+}
+
+.form-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-grid input,
+.form-grid select {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 0.25rem;
+}
+
+.btn {
+  background-color: #0d6efd;
+  border: none;
+  color: white;
+  padding: 0.6rem;
+  border-radius: 0.25rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #0b5ed7;
+}
+
+.list-group {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list-group li {
+  padding: 0.75rem;
+  border-bottom: 1px solid #eee;
+}
+
+.footer {
+  background-color: #212529;
+  color: white;
+  padding: 2rem 0;
+  margin-top: 2rem;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.footer h5 {
+  color: #ffc107;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer hr {
+  margin: 2rem 0;
+  border-color: rgba(255,255,255,0.2);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.page-subtitle {
+  text-align: center;
+  color: #6c757d;
+  margin-bottom: 2rem;
+}
+
+.timeline-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-left: 3px solid #0dcaf0;
+}
+
+.timeline-list li {
+  position: relative;
+  padding: 1rem 1rem 1rem 2rem;
+  margin-bottom: 1rem;
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.timeline-list li::before {
+  content: "●";
+  position: absolute;
+  left: -0.75rem;
+  top: 1.25rem;
+  font-size: 1rem;
+  color: #0dcaf0;
+}
+
+.timeline-list .high {
+  border-left: 5px solid #dc3545;
+}
+.timeline-list .medium {
+  border-left: 5px solid #ffc107;
+}
+.timeline-list .low {
+  border-left: 5px solid #198754;
+}
+
+.about-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+}
+
+.about-image img {
+  max-width: 100%;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text .lead {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.feature-list li {
+  background: #fff;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
